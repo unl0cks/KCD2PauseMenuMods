@@ -1,0 +1,10 @@
+-- KCD2 Pause Menu Mods – main framework config
+-- This file is auto-executed by pausemods.lua on startup.
+-- It sets up the top-level "Mods" hub page that is always present.
+-- Do NOT remove or rename this file.
+
+-- The hub menu and its first page are already created in Lua,
+-- but you can add persistent framework-level buttons here.
+-- For example, a link to an in-game readme or credits:
+
+-- pausemods_newbutton "PauseModsHub" "Mods" "About This Framework" "KCD2 Pause Menu Mods v1.0.0 – Add pausemods_setMainPage to your mod cfg to appear here." "true" "lua" ""
