@@ -3,8 +3,8 @@
   <info>
     <name>KCD2 Pause Menu Mods</name>
     <description>Adds a native "Mods" button directly into the KCD2 pause/ESC menu via a patched Libs/UI/Menu.gfx. Provides a navigable menu framework + a full user.cfg / CVar editor (Simple and Advanced modes) + keybind viewer that scans all installed mods. Fully compatible with KCD2 Native Menus Creator (kcdmenus_* commands and kcdmenus global object).</description>
-    <author>YourNameHere</author>
-    <version>1.7.2</version>
+    <author>1tidlostliv</author>
+    <version>1.7.5</version>
     <modid>pausemods</modid>
     <modifies_level>false</modifies_level>
     <created_on>2026-05-22</created_on>
